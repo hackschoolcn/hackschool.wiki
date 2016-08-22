@@ -13,3 +13,4 @@ Welcome to the hackschool wiki!
 * 小组内成员请登陆 [Tower](https://tower.im/projects/4662ebd7b07a498cb4ec0b17acf8c318/) 查看组长分配的项目任务
 
 # Model 关系图 - 实时更新
+![](http://imageshack.com/a/img923/9595/hoDMSm.jpg)
