@@ -8,6 +8,7 @@ Welcome to the hackschool wiki!
 * 每天下午 4:00 推送分支前，先再次使用 `git pull origin develop` 更新自己本地的 `develop` 分支
 * 然后在自己本地上使用 `git rebase` 尝试与更新后的 `develop` 分支合并
 * 在本地解决各种出现的冲突问题后再 `git push origin [Branch]` 推送分支到 Github 上，并建立 Pull Request，Base 选择 develop
+* Pull Request 必须显示是 Able to Merge 的绿色按钮，该 Pull Request 会被拒绝
 
 # 开发用帐号
 
